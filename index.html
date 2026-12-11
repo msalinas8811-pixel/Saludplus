@@ -6840,6 +6840,9 @@ body::before{background:var(--sp-bg)!important}
 #spApp #mapa-presion .map-patient-summary :is(strong,span,p){color:var(--sp-ink)!important}
 #spApp #mapa-presion .map-patient-summary span{color:var(--sp-ink2)!important}
 #spApp #mapa-presion .map-monitor-shell{background:var(--sp-surface)!important;background-image:none!important}
+/* Lo que la app oculta con [hidden] debe ocultarse siempre (filtros de Exámenes, etc.) */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) [hidden],#spApp V[hidden]{display:none!important}
+#spApp #examenes .exam-filter-empty{padding:18px 14px!important;border:1.5px dashed var(--sp-line)!important;border-radius:var(--sp-r-md)!important;background:var(--sp-raised)!important;color:var(--sp-ink2)!important;text-align:center;font-size:.9rem}
 
 </style>
 <script id="panel-js">
