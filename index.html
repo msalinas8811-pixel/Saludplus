@@ -17,6 +17,7 @@
 </head>
 <body>
 
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap">
 <style>/* SaludPlus v22 · estilos
    Concepto: barra inferior en móvil, menú lateral en escritorio; tarjetas claras con color tomado del logo (azul, turquesa, verde). */
 
@@ -2414,7 +2415,7 @@ body #inicio .hello .hl-line{height:32px}
  <symbol id="i-panel" viewBox="0 0 24 24"><path d="M5 20v-8M12 20V5M19 20v-5M3 20h18"/></symbol>
 </svg>
 
-<div class="app">
+<div class="app" id="spApp">
 
  <aside class="sidebar" aria-label="Navegación principal">
   <div class="brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMTZiOGVmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDg3OWM5Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMjBjOGM0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDg3OWI5Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYThlNjNmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjFiOTc4Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHJ4PSI1NCIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMjggMjAgQzEwMyA1MSA5MSA2OCA5MSA5MSBhMzcgMzcgMCAwIDAgNzQgMCBjMC0yMy0xMi00MC0zNy03MVoiIGZpbGw9InVybCgjYikiLz48Y2lyY2xlIGN4PSIxMjgiIGN5PSI5MCIgcj0iMTEiIGZpbGw9IiNlYWZhZmYiLz48cGF0aCBkPSJNMTIwIDIyNCBDODcgMTk0IDQ4IDE1MSA0NyAxMTYgQzQ2IDkxIDY1IDc3IDg4IDg5IEMxMDkgMTAwIDEyMiAxMjcgMTI4IDE1MSBDMTM0IDEyNiAxNTEgOTggMTc0IDg4IEMxOTggNzggMjE2IDk1IDIwOCAxMjAgQzE5OSAxNTQgMTU5IDE5OSAxMzYgMjI0WiIgZmlsbD0idXJsKCN0KSIvPjxwYXRoIGQ9Ik0xMzAgMjIyIEMxNDYgMTgyIDE3MCAxMzcgMTk5IDExMiBDMjE4IDk2IDIzOSAxMDYgMjMyIDEzMCBDMjIxIDE2NiAxODAgMjA0IDE0NSAyMjZaIiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTEyNiAyMjMgQzk4IDIwNSA3MSAxODUgNTcgMTYwIEM0NSAxMzkgNTYgMTIzIDc1IDEzMSBDOTcgMTQxIDExNyAxNzMgMTI2IDIyM1oiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTI4IDE0OSBMMTI4IDIyMSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjk1Ii8+PHBhdGggZD0iTTEyOCAxODkgQzEwOCAxNjUgOTIgMTQ0IDcyIDEyOCBNMTMyIDE4NCBDMTU2IDE1NSAxODAgMTMzIDIwOSAxMTYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii45Ii8+PC9zdmc+" alt="Logo SaludPlus"><div><b>Salud<span>Plus</span></b><small data-i18n>Control hoy, bienestar mañana</small></div></div>
@@ -3826,7 +3827,6 @@ const NAV = [
   { id: 'panel', label: 'Panel', icon: 'panel', views: ['panel'] },
   { id: 'avisos', label: 'Avisos', icon: 'bell', views: ['avisos'] },
   { id: 'asistente', label: 'Asistente', icon: 'chat', views: ['asistente'] },
-  { id: 'guia', label: 'Guía', icon: 'book', views: ['guia'] },
   { id: 'reportes', label: 'Reportes', icon: 'file', views: ['reportes', 'examrep', 'respaldo'] }
 ];
 const AI_ON = !(window.SP_FEATURES && window.SP_FEATURES.assistant === false);
@@ -6543,6 +6543,304 @@ body dialog.inst-sheet .inst-warn{margin:12px 0 0;padding:10px 12px;border-radiu
 body dialog.inst-sheet .inst-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
 body dialog.inst-sheet .btn{min-height:46px;border-radius:14px}
 
+/* SaludPlus v70 · "Calma clínica con pulso"
+   Layout: una columna móvil; encabezado de módulo en banda suave con chip de color; el único panel oscuro es "Hoy" en Inicio.
+   Cada módulo tiene su color (presión rosa, glucosa violeta, agua cielo, medicinas ámbar, consultas verde, exámenes índigo); el resto usa el teal de la marca. */
+:root{
+  --sp-bg:#EEF4F4; --sp-surface:#FFFFFF; --sp-raised:#F7FAFA; --sp-ink:#10273A; --sp-ink2:#3A5163; --sp-muted:#5C7180; --sp-line:#D9E5E7; --sp-line2:#E8EFF0;
+  --sp-brand:#0B7A75; --sp-brand2:#13A39A; --sp-brand-soft:#E0F2F0; --sp-brand-ink:#08605C;
+  --sp-hero1:#0E3B47; --sp-hero2:#0A5D63;
+  --sp-ok:#137A4B; --sp-ok-bg:#E1F4E9; --sp-warn:#8A5200; --sp-warn-bg:#FFF1D9; --sp-high:#B4410C; --sp-high-bg:#FFE7D9; --sp-bad:#B42318; --sp-bad-bg:#FDE6E3;
+  --sp-r-xl:26px; --sp-r-lg:20px; --sp-r-md:14px; --sp-r-sm:10px;
+  --sp-sh1:0 1px 2px rgba(16,39,58,.05),0 2px 8px rgba(16,39,58,.04); --sp-sh2:0 10px 30px rgba(16,39,58,.10);
+  --sp-ease:cubic-bezier(.23,1,.32,1); --sp-ease-io:cubic-bezier(.77,0,.175,1); --sp-drawer:cubic-bezier(.32,.72,0,1);
+  --sp-fast:160ms; --sp-med:240ms;
+  --sp-font:"Manrope",ui-rounded,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mod:var(--sp-brand); --mod2:var(--sp-brand2); --mod-soft:var(--sp-brand-soft); --mod-ink:var(--sp-brand-ink);
+}
+/* Colores por módulo */
+#spApp :is(#presion,#mapa-presion,#graficas){--mod:#C8364F;--mod2:#E5566E;--mod-soft:#FDEEF1;--mod-ink:#9E2238}
+#spApp #glucosa{--mod:#6D3FD0;--mod2:#8B63E6;--mod-soft:#F3EEFD;--mod-ink:#5228AE}
+#spApp #agua{--mod:#0B78BC;--mod2:#2B98DA;--mod-soft:#E7F3FB;--mod-ink:#0A5E93}
+#spApp #medicamentos{--mod:#B5620A;--mod2:#D98319;--mod-soft:#FFF3E2;--mod-ink:#8A4B00}
+#spApp #consultas{--mod:#0C8263;--mod2:#19A57F;--mod-soft:#E3F6EF;--mod-ink:#0A6950}
+#spApp :is(#examenes,#examrep){--mod:#3A50CC;--mod2:#5B70E3;--mod-soft:#ECEFFD;--mod-ink:#2C3FA8}
+
+html,body{background:var(--sp-bg)!important}
+body{font-family:var(--sp-font)!important;color:var(--sp-ink)!important;-webkit-font-smoothing:antialiased;letter-spacing:0}
+body::before{background:var(--sp-bg)!important}
+#spApp button,#spApp input,#spApp select,#spApp textarea{font-family:inherit}
+
+/* ---------- Barra superior ---------- */
+#spApp .appbar{background:rgba(238,244,244,.86)!important;-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent!important;transition:border-color var(--sp-med) var(--sp-ease),box-shadow var(--sp-med) var(--sp-ease)}
+#spApp.scrolled .appbar{border-bottom-color:var(--sp-line)!important;box-shadow:0 4px 18px rgba(16,39,58,.06)}
+#spApp .appbar .brand b{font-weight:800;letter-spacing:-.02em;color:var(--sp-ink)}
+#spApp .appbar .brand b span{color:var(--sp-brand2)}
+#spApp .appbar .brand small{color:var(--sp-muted)}
+#spApp .langpick{background:var(--sp-surface)!important;border:1px solid var(--sp-line)!important}
+#spApp .langpick button{min-height:34px;min-width:40px}
+#spApp .langpick button.on{background:var(--sp-brand)!important;color:#fff!important}
+
+/* ---------- Contenido y vistas ---------- */
+#spApp .content{padding-top:14px!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo).view.active{background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:0!important;display:grid!important;gap:14px!important;align-content:start;color:var(--sp-ink)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo).view>*{margin-top:0!important;margin-bottom:0!important;min-width:0}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo).view.active.sp-enter>*{animation:spIn .42s var(--sp-ease) both;animation-delay:calc(var(--i,0) * 40ms)}
+@keyframes spIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* Volver */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .back-home-btn{justify-self:start;display:inline-flex!important;align-items:center;gap:6px;min-height:40px!important;padding:0 14px 0 10px!important;border-radius:99px!important;background:var(--sp-surface)!important;border:1px solid var(--sp-line)!important;box-shadow:none!important;color:var(--sp-ink2)!important;font-weight:700!important;font-size:.86rem!important;transition:transform var(--sp-fast) var(--sp-ease),background var(--sp-fast)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .back-home-btn:active{transform:scale(.97)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .back-home-btn span:first-child{font-size:1.1rem!important;color:var(--mod)}
+
+/* Encabezado de módulo: banda suave + chip de color */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero){position:relative;overflow:hidden;display:flex!important;align-items:center;gap:14px;min-height:0!important;padding:16px 16px 26px 76px!important;border-radius:var(--sp-r-xl)!important;background:var(--mod-soft)!important;border:0!important;box-shadow:none!important;color:var(--sp-ink)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero)::before{content:"";position:absolute;left:16px;top:16px;width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,var(--mod2),var(--mod));box-shadow:0 8px 18px color-mix(in srgb,var(--mod) 35%,transparent)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero)::after{content:"";position:absolute;left:27px;top:27px;width:24px;height:24px;background:#fff;-webkit-mask:var(--mh-ic) center/contain no-repeat;mask:var(--mh-ic) center/contain no-repeat}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) h2{color:var(--sp-ink)!important;font-size:1.32rem!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.2!important;margin:0!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) p{color:var(--sp-ink2)!important;font-size:.88rem!important;line-height:1.4!important;margin:3px 0 0!important;opacity:1!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero)>div{min-width:0}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) :is(.hl-wrap,.hl-heart,img,.vt-head-ic,.water-drop-mark,.med-pill-icon,.visits-heading-icon,.exam-hero-icon,.med-hero-art){display:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) .hl-line{position:absolute!important;left:0;right:0;bottom:0;height:22px!important;opacity:.9}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) .hl-line path,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) .hl-line polyline{stroke:var(--mod)!important}
+/* íconos de encabezado (máscaras) */
+#spApp{--ic-heart:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z'/%3E%3Cpath d='M3 12h4l2-3 3 6 2-3h7'/%3E%3C/svg%3E");
+ --ic-drop:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z'/%3E%3Cpath d='M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5'/%3E%3C/svg%3E");
+ --ic-glass:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.3H9a1.5 1.5 0 0 1-1.5-1.3z'/%3E%3Cpath d='M7 9c2.5 1.2 7.5 1.2 10 0'/%3E%3C/svg%3E");
+ --ic-pill:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2.5' y='8' width='19' height='8' rx='4' transform='rotate(-40 12 12)'/%3E%3Cpath d='M9 8.5l6 7'/%3E%3C/svg%3E");
+ --ic-cal:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3.5' y='5' width='17' height='15.5' rx='3'/%3E%3Cpath d='M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4'/%3E%3C/svg%3E");
+ --ic-flask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3'/%3E%3Cpath d='M7.5 15h9'/%3E%3C/svg%3E");
+ --ic-user:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7'/%3E%3C/svg%3E");
+ --ic-bell:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 16V11a6 6 0 0 1 12 0v5l2 2H4z'/%3E%3Cpath d='M10 21h4'/%3E%3C/svg%3E");
+ --ic-book:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z'/%3E%3Cpath d='M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5'/%3E%3C/svg%3E");
+ --ic-chart:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20V10M10 20V4M16 20v-7M22 20H2'/%3E%3C/svg%3E");
+ --ic-doc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 3v5h5M9 13h6M9 17h4'/%3E%3C/svg%3E");
+ --ic-shield:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z'/%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3C/svg%3E")}
+#spApp :is(#presion,#mapa-presion,#graficas){--mh-ic:var(--ic-heart)} #spApp #glucosa{--mh-ic:var(--ic-drop)} #spApp #agua{--mh-ic:var(--ic-glass)} #spApp #medicamentos{--mh-ic:var(--ic-pill)}
+#spApp #consultas{--mh-ic:var(--ic-cal)} #spApp :is(#examenes,#examrep){--mh-ic:var(--ic-flask)} #spApp #paciente{--mh-ic:var(--ic-user)} #spApp #avisos{--mh-ic:var(--ic-bell)}
+#spApp #guia{--mh-ic:var(--ic-book)} #spApp #panel{--mh-ic:var(--ic-chart)} #spApp #reportes{--mh-ic:var(--ic-doc)} #spApp #respaldo{--mh-ic:var(--ic-shield)} #spApp #asistente{--mh-ic:var(--ic-user)}
+
+/* ---------- Superficies ---------- */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.card,details.fold,.pn-card){background:var(--sp-surface)!important;border:1px solid var(--sp-line2)!important;border-radius:var(--sp-r-lg)!important;box-shadow:var(--sp-sh1)!important;color:var(--sp-ink)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.card,.pn-card) h3{color:var(--sp-ink)!important;font-weight:800!important;letter-spacing:-.01em}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.muted,.fine,small){color:var(--sp-muted)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .item{background:var(--sp-raised)!important;border:1px solid var(--sp-line2)!important;border-radius:var(--sp-r-md)!important;box-shadow:none!important}
+
+/* ---------- Botones ---------- */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) button.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--sp-r-md)!important;border:0!important;background:var(--mod)!important;background-image:none!important;color:#fff!important;font-weight:800!important;font-size:.95rem!important;box-shadow:0 6px 16px color-mix(in srgb,var(--mod) 28%,transparent)!important;transition:transform var(--sp-fast) var(--sp-ease),box-shadow var(--sp-fast) var(--sp-ease),filter var(--sp-fast);touch-action:manipulation}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn:hover{filter:brightness(1.05)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn:active{transform:scale(.97)!important;box-shadow:0 2px 8px color-mix(in srgb,var(--mod) 25%,transparent)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn.secondary{background:var(--mod-soft)!important;color:var(--mod-ink)!important;box-shadow:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn.ghost{background:var(--sp-surface)!important;color:var(--mod-ink)!important;border:1.5px solid var(--sp-line)!important;box-shadow:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn.danger{background:var(--sp-bad-bg)!important;color:var(--sp-bad)!important;box-shadow:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .btn.small{min-height:40px!important;padding:0 14px!important;font-size:.85rem!important;border-radius:12px!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(button,a,input,select,textarea,summary):focus-visible{outline:3px solid color-mix(in srgb,var(--mod) 45%,transparent)!important;outline-offset:2px}
+
+/* ---------- Formularios ---------- */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .field label,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) label.lbl{color:var(--sp-ink2)!important;font-size:.8rem!important;font-weight:700!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=file]),select,textarea){min-height:48px;border-radius:var(--sp-r-md)!important;border:1.5px solid var(--sp-line)!important;background:var(--sp-surface)!important;color:var(--sp-ink)!important;font-size:16px!important;box-shadow:none!important;transition:border-color var(--sp-fast),box-shadow var(--sp-fast)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(input,select,textarea):focus{border-color:var(--mod)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--mod) 16%,transparent)!important;outline:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) input::placeholder,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) textarea::placeholder{color:#8A9BA6!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) input[type=checkbox],#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) input[type=radio]{accent-color:var(--mod)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) input[type=file]{font-size:.9rem;color:var(--sp-ink2)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) input[type=file]::file-selector-button{min-height:40px;margin-right:10px;padding:0 14px;border:0;border-radius:12px;background:var(--mod-soft);color:var(--mod-ink);font:700 .85rem var(--sp-font);cursor:pointer}
+
+/* Pestañas segmentadas genéricas */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.seg,.subtabs,.vtabs,.cs-tabs){background:var(--sp-line2)!important;border-radius:16px!important;padding:4px!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.seg,.subtabs,.vtabs,.cs-tabs) button{border-radius:12px!important;min-height:42px;color:var(--sp-ink2)!important;font-weight:700!important;transition:background var(--sp-fast),color var(--sp-fast)}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.seg,.subtabs,.vtabs,.cs-tabs) button:is(.active,.on,[aria-selected="true"]){background:var(--sp-surface)!important;color:var(--mod-ink)!important;box-shadow:var(--sp-sh1)!important}
+
+/* Tablas */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) table th{color:var(--sp-muted)!important;font-weight:700!important;font-size:.78rem!important;background:transparent!important;border-bottom:1px solid var(--sp-line)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) table td{border-bottom:1px solid var(--sp-line2)!important;font-variant-numeric:tabular-nums}
+
+/* Avisos y notas */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .notice{background:var(--sp-warn-bg)!important;color:var(--sp-warn)!important;border:0!important;border-radius:var(--sp-r-md)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .notice.info,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .goodnote{background:var(--mod-soft)!important;color:var(--mod-ink)!important;border:0!important;border-radius:var(--sp-r-md)!important}
+
+/* ---------- Barra inferior ---------- */
+#spApp .tabbar{background:rgba(255,255,255,.92)!important;-webkit-backdrop-filter:saturate(1.5) blur(18px);backdrop-filter:saturate(1.5) blur(18px);border-top:1px solid var(--sp-line)!important;box-shadow:0 -6px 24px rgba(16,39,58,.06);grid-template-columns:repeat(5,minmax(0,1fr))!important;grid-auto-flow:row!important;position:fixed}
+#spApp .tabbar .tab{position:relative;z-index:1;color:var(--sp-muted)!important;font-weight:700!important;font-size:11.5px!important;min-height:64px!important;gap:3px!important;background:none!important;transition:color var(--sp-med) var(--sp-ease)}
+#spApp .tabbar .tab .ico{background:transparent!important;width:52px!important;height:30px!important;transition:transform var(--sp-med) var(--sp-ease)}
+#spApp .tabbar .tab.active{color:var(--sp-brand-ink)!important}
+#spApp .tabbar .tab.active .ico{transform:translateY(-1px)}
+#spApp .tabbar .tab:active .ico{transform:scale(.92)}
+#spApp .tabbar .sp-ind{position:absolute;z-index:0;top:8px;left:0;width:52px;height:30px;border-radius:99px;background:var(--sp-brand-soft);transition:transform .38s var(--sp-ease),opacity .2s;pointer-events:none}
+#spApp .tabbar .sp-gap{display:block}
+#spApp .sp-fab{position:fixed;z-index:35;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:60px;height:60px;margin-left:-30px;border:0;border-radius:22px;background:linear-gradient(145deg,var(--sp-brand2),var(--sp-brand));color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(11,122,117,.38),0 0 0 6px var(--sp-bg);cursor:pointer;transition:transform var(--sp-med) var(--sp-ease),border-radius var(--sp-med) var(--sp-ease);touch-action:manipulation}
+#spApp .sp-fab svg{width:28px;height:28px;transition:transform var(--sp-med) var(--sp-ease)}
+#spApp .sp-fab:active{transform:scale(.94)}
+#spApp .sp-fab[aria-expanded="true"] svg{transform:rotate(45deg)}
+#spApp .sp-fab:focus-visible{outline:3px solid rgba(11,122,117,.5);outline-offset:4px}
+@media (min-width:960px){#spApp .sp-fab{bottom:24px;left:auto;right:28px;margin:0}}
+
+/* ---------- Hoja de registro rápido ---------- */
+.sp-sheet-back{position:fixed;inset:0;z-index:70;background:rgba(10,30,44,.42);opacity:0;transition:opacity .24s var(--sp-ease)}
+.sp-sheet-back.open{opacity:1}
+.sp-sheet{position:fixed;z-index:71;left:0;right:0;bottom:0;max-height:88dvh;overflow:auto;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--sp-surface);border-radius:28px 28px 0 0;box-shadow:0 -20px 50px rgba(10,30,44,.22);transform:translateY(100%);transition:transform .42s var(--sp-drawer);font-family:var(--sp-font);color:var(--sp-ink)}
+.sp-sheet.open{transform:none}
+.sp-sheet .grab{width:42px;height:5px;border-radius:99px;background:var(--sp-line);margin:4px auto 12px}
+.sp-sheet h2{margin:0 0 4px;font-size:1.2rem;font-weight:800;letter-spacing:-.02em}
+.sp-sheet .sub{margin:0 0 14px;color:var(--sp-muted);font-size:.88rem}
+.sp-qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sp-q{--c:var(--sp-brand);--s:var(--sp-brand-soft);display:grid;grid-template-columns:44px 1fr;align-items:center;gap:10px;min-height:72px;padding:12px;border:0;border-radius:18px;background:var(--s);color:var(--sp-ink);text-align:left;font:inherit;cursor:pointer;transition:transform var(--sp-fast) var(--sp-ease)}
+.sp-q:active{transform:scale(.97)}
+.sp-q i{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--c);color:#fff}
+.sp-q i svg{width:22px;height:22px}
+.sp-q b{display:block;font-size:.95rem;font-weight:800;line-height:1.2}
+.sp-q small{display:block;color:var(--sp-ink2);font-size:.76rem;margin-top:2px}
+.sp-q.bp{--c:#C8364F;--s:#FDEEF1}.sp-q.gl{--c:#6D3FD0;--s:#F3EEFD}.sp-q.wa{--c:#0B78BC;--s:#E7F3FB}.sp-q.vi{--c:#0C8263;--s:#E3F6EF}
+.sp-meds{margin-top:16px}
+.sp-meds h3{margin:0 0 8px;font-size:1rem;font-weight:800}
+.sp-mrow{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 8px 8px 12px;border-radius:16px;background:#FFF7EC;margin-bottom:8px}
+.sp-mrow .t{flex:1;min-width:0}.sp-mrow b{display:block;font-size:.92rem}.sp-mrow small{color:#8A4B00;font-size:.78rem}
+.sp-mrow button{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:#B5620A;color:#fff;font:800 .85rem var(--sp-font);cursor:pointer;transition:transform var(--sp-fast) var(--sp-ease),background .2s}
+.sp-mrow button:active{transform:scale(.96)}
+.sp-mrow.done{background:var(--sp-ok-bg)}.sp-mrow.done small{color:var(--sp-ok)}.sp-mrow.done button{background:var(--sp-ok)}
+.sp-empty-m{margin:0;padding:12px;border-radius:14px;background:var(--sp-raised);color:var(--sp-muted);font-size:.86rem}
+.sp-close{width:100%;min-height:48px;margin-top:12px;border:0;border-radius:14px;background:var(--sp-line2);color:var(--sp-ink);font:800 .95rem var(--sp-font);cursor:pointer}
+
+@media (prefers-reduced-motion:reduce){#spApp *,#spApp *::before,#spApp *::after,.sp-sheet,.sp-sheet-back{animation:none!important;transition:none!important}}
+
+/* ---------- Inicio ---------- */
+#spApp #inicio .hello{position:relative;overflow:hidden;display:grid!important;gap:14px;padding:18px 16px 16px!important;border-radius:28px!important;background:radial-gradient(120% 90% at 100% 0%,#12757A 0,transparent 60%),linear-gradient(160deg,var(--sp-hero1),var(--sp-hero2))!important;color:#fff!important;box-shadow:0 18px 40px rgba(14,59,71,.28)!important;border:0!important;margin:0!important}
+#spApp #inicio .hello .eyebrow{color:rgba(255,255,255,.78)!important;font-size:.84rem!important;font-weight:600!important;text-transform:none!important;letter-spacing:0!important}
+#spApp #inicio .hello h1{color:#fff!important;font-size:1.65rem!important;font-weight:800!important;letter-spacing:-.025em!important;line-height:1.15!important;margin:2px 0 0!important}
+#spApp #inicio .hello .home-patient-identity{color:rgba(255,255,255,.82)!important;font-size:.88rem!important;margin:4px 0 0!important}
+#spApp #inicio .hello .quick{display:none!important}
+#spApp #inicio .hello .hl-heart{position:absolute!important;top:16px;right:14px;width:44px!important;height:44px!important}
+#spApp #inicio .hello .hl-line{opacity:.5}
+#spApp #inicio .hello .hl-line path,#spApp #inicio .hello .hl-line polyline{stroke:#7EE7DA!important}
+.sp-today{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.sp-t{display:grid;align-content:start;gap:2px;min-height:96px;padding:11px 12px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:rgba(255,255,255,.08);color:#fff;text-align:left;font:inherit;cursor:pointer;transition:transform var(--sp-fast) var(--sp-ease),background var(--sp-fast);touch-action:manipulation}
+.sp-t:active{transform:scale(.97);background:rgba(255,255,255,.14)}
+.sp-t .lb{display:flex;align-items:center;gap:6px;color:rgba(255,255,255,.8);font-size:.76rem;font-weight:700}
+.sp-t .lb i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.sp-t .v{font-size:1.45rem;font-weight:800;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.sp-t .v small{font-size:.7rem;font-weight:700;color:rgba(255,255,255,.75);margin-left:3px}
+.sp-t .st{justify-self:start;margin-top:3px;padding:2px 8px;border-radius:99px;font-size:.7rem;font-weight:800;background:rgba(255,255,255,.16);color:#fff}
+.sp-t .st.ok{background:#BDEFD3;color:#0D5C37}.sp-t .st.elev{background:#FFE6A6;color:#6B4200}.sp-t .st.s1{background:#FFD1B3;color:#7A2F00}.sp-t .st.s2,.sp-t .st.crisis{background:#FFC2C8;color:#86101F}.sp-t .st.low{background:#C9DCFF;color:#0B3270}
+.sp-t .when{color:rgba(255,255,255,.7);font-size:.72rem;margin-top:2px}
+.sp-t .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;margin-top:6px}
+.sp-t .bar b{display:block;height:100%;border-radius:99px;background:#6FD3F5;width:0;transition:width .9s var(--sp-ease)}
+.sp-t.bp{--c:#FF8FA0}.sp-t.gl{--c:#C6A8FF}.sp-t.wa{--c:#7ED4F7}.sp-t.me{--c:#FFC56E}
+/* tarjetas de módulos */
+#spApp #inicio .home-shortcuts{padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;margin:0!important}
+#spApp #inicio .home-shortcuts .shortcuts-heading{display:none!important}
+#spApp #inicio .sp-sec{display:flex;align-items:baseline;justify-content:space-between;margin:2px 2px -4px}
+#spApp #inicio .sp-sec h2{margin:0;font-size:1.02rem;font-weight:800;color:var(--sp-ink);letter-spacing:-.01em}
+#spApp #inicio .shortcut-grid{gap:10px!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#spApp #inicio .shortcut-card{min-height:96px!important;padding:14px 12px!important;border-radius:22px!important;border:0!important;background:linear-gradient(150deg,var(--k2),var(--k))!important;box-shadow:0 8px 18px color-mix(in srgb,var(--k) 26%,transparent)!important;transition:transform var(--sp-fast) var(--sp-ease),box-shadow var(--sp-fast)!important}
+#spApp #inicio .shortcut-card:active{transform:scale(.97)!important}
+#spApp #inicio .shortcut-card .shortcut-arrow{display:none!important}
+#spApp #inicio .shortcut-card .shortcut-copy strong{font-size:1.02rem!important;font-weight:800!important;letter-spacing:-.01em}
+#spApp #inicio .shortcut-card .shortcut-copy small{font-size:.76rem!important;opacity:.95}
+#spApp #inicio .shortcut-bp{--k:#C8364F;--k2:#E5566E}#spApp #inicio .shortcut-glucose{--k:#6D3FD0;--k2:#8B63E6}#spApp #inicio .shortcut-water{--k:#0B78BC;--k2:#2B98DA}
+#spApp #inicio .shortcut-meds{--k:#B5620A;--k2:#D98319}#spApp #inicio .shortcut-visits{--k:#0C8263;--k2:#19A57F}#spApp #inicio .shortcut-exams{--k:#3A50CC;--k2:#5B70E3}
+#spApp #inicio .shortcut-guide{--k:#0B7A75;--k2:#13A39A}#spApp #inicio .shortcut-profile{--k:#1F3A52;--k2:#36597A}
+#spApp #inicio .shortcut-profile{grid-column:auto!important}
+#spApp #inicio .pn-home-cta{display:none!important}
+#spApp #inicio .example-banner{border-radius:var(--sp-r-lg)!important}
+
+/* ---------- Ajustes de componentes heredados ---------- */
+#spApp #inicio .hello>div:first-child{padding-right:48px}
+#spApp #inicio .hello .hl-heart{top:16px!important;right:14px!important;width:38px!important;height:38px!important}
+#spApp #inicio .shortcut-card .shortcut-copy strong{color:#fff!important}
+#spApp #inicio .shortcut-card .shortcut-copy small{color:rgba(255,255,255,.92)!important}
+#spApp #inicio .shortcut-card .shortcut-icon{background:rgba(255,255,255,.16)!important;border-color:rgba(255,255,255,.22)!important}
+/* Acciones principales con estilo propio */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.glucose-register-btn,.med-add-main,.visit-add-main,.gd-btn:not(.ghost),.pn-btn-main,.rp-tile.primary,#newResultBtn){background:var(--mod)!important;background-image:none!important;color:#fff!important;border:0!important;border-radius:var(--sp-r-md)!important;box-shadow:0 8px 18px color-mix(in srgb,var(--mod) 28%,transparent)!important;min-height:50px;font-weight:800!important;transition:transform var(--sp-fast) var(--sp-ease)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.glucose-register-btn,.med-add-main,.visit-add-main,.gd-btn,.pn-btn,.rp-tile,#newResultBtn,#exNewPlan,.rp-chip,.pn-chip,.exam-category,.chipbtn,.ex-more,.med-state,.gd-step,.water-add-grid button):active{transform:scale(.97)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(#exNewPlan,.gd-btn.ghost,.pn-btn-ghost){background:var(--sp-surface)!important;color:var(--mod-ink)!important;border:1.5px solid var(--sp-line)!important;box-shadow:none!important;border-radius:var(--sp-r-md)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.water-edit-goal,.water-undo,.ex-all,.exam-filter-button){color:var(--mod-ink)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.exam-category.active,.pn-chip.on,.rp-chip.on,.visits-tabs button.active,.gd-tabs button.on){background:var(--sp-surface)!important;background-image:none!important;color:var(--mod-ink)!important;box-shadow:var(--sp-sh1),inset 0 0 0 1.5px color-mix(in srgb,var(--mod) 35%,transparent)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.pn-chips,.rp-chips,.visits-tabs,.gd-tabs){background:var(--sp-line2)!important;border-radius:16px!important;padding:4px!important;border:0!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.pn-chip,.rp-chip,.visits-tabs button,.gd-tabs button){color:var(--sp-ink2)!important;font-weight:700!important;border-radius:12px!important}
+#spApp #guia .gd-tabs button span{display:none!important}
+#spApp #guia .gd-tabs button{min-height:44px!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.rp-tile:not(.primary),.exam-stat-card,.water-add-grid button,.gd-step){background:var(--mod-soft)!important;background-image:none!important;color:var(--sp-ink)!important;border:0!important;box-shadow:none!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .exam-category:not(.active){background:var(--sp-surface)!important;border:1px solid var(--sp-line2)!important;color:var(--sp-ink2)!important}
+#spApp #agua .water-add-grid button>span:first-child{display:none!important}
+#spApp #agua .water-add-grid button::before{content:"";display:block;width:24px;height:24px;margin:0 auto 4px;background:var(--mod);-webkit-mask:var(--ic-glass) center/contain no-repeat;mask:var(--ic-glass) center/contain no-repeat}
+#spApp #agua .water-add-grid button{min-height:72px!important;border-radius:16px!important}
+#spApp #agua .water-add-grid button strong{color:var(--mod-ink)!important}
+#spApp #agua .water-add-grid+* button,#spApp #agua button:not([class]):not(.water-add-grid button){background:var(--mod)!important;color:#fff!important}
+
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) :is(h1,h2,h3,strong.title){color:var(--sp-ink)!important;-webkit-text-fill-color:currentColor}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) :is(h1,h2){font-size:1.32rem!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.2!important;margin:0!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.page-head,.water-heading,.med-hero,.visits-heading,.exam-hero) :is(p,.water-kicker,.med-kicker,.visits-kicker,span:not([class])){color:var(--sp-ink2)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.water-kicker,.med-kicker,.visits-kicker){display:none!important}
+#spApp #medicamentos .med-hero{display:grid!important;gap:12px;padding:16px!important}
+#spApp #medicamentos .med-hero .med-hero-copy{padding-left:60px;min-height:46px;display:flex;flex-direction:column;justify-content:center}
+#spApp #medicamentos .med-hero .med-hero-copy :is(h1,h2){color:var(--sp-ink)!important}
+#spApp #medicamentos .med-hero>*:not(.med-hero-copy):not(.hl-line){background:var(--sp-surface)!important;border:0!important;box-shadow:var(--sp-sh1)!important;border-radius:18px!important}
+#spApp #inicio .hello :is(.hl-wrap,.hl-heart,.hl-ring){display:none!important}
+#spApp #inicio .hello>div:first-child{padding-right:0}
+#spApp #agua .water-add-grid button::before{content:none!important}
+#spApp #agua .water-add-grid button[data-water]::before{content:""!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.med-state){background:var(--mod-soft)!important;color:var(--mod-ink)!important;border:1.5px solid color-mix(in srgb,var(--mod) 30%,transparent)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.med-state.done,.med-state.taken,.med-state[aria-pressed="true"]){background:var(--sp-ok-bg)!important;color:var(--sp-ok)!important;border-color:transparent!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.visits-summary>*,.exam-stat-card){background:var(--sp-surface)!important;background-image:none!important;border:1px solid var(--sp-line2)!important;box-shadow:var(--sp-sh1)!important;border-radius:18px!important;color:var(--sp-ink)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) :is(.visits-summary,.exam-stat-grid) :is(strong,b){color:var(--mod-ink)!important}
+
+/* ---------- Reportes: resumen claro ---------- */
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rp-tile.primary :is(small,span,p){color:rgba(255,255,255,.9)!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rp-tile.primary :is(strong,b){color:#fff!important}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .premium-clear{background:var(--sp-surface)!important;color:var(--mod-ink)!important;border:1.5px solid var(--sp-line)!important;box-shadow:none!important}
+#spApp #mapa-presion :is(p,.muted,small,label+p,.fine):not(.notice *){color:var(--sp-ink2)!important;-webkit-text-fill-color:currentColor}
+.rs-card h3{margin:0!important;font-size:1.12rem!important}
+.rs-period{margin:2px 0 12px!important;color:var(--sp-muted,#5C7180);font-size:.85rem}
+.rs-list{display:grid;gap:10px}
+.rs-row{--c:#0B7A75;--s:#E0F2F0;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px;border-radius:16px;background:var(--s)}
+.rs-k-bp{--c:#C8364F;--s:#FDEEF1}.rs-k-gl{--c:#6D3FD0;--s:#F3EEFD}.rs-k-me{--c:#B5620A;--s:#FFF3E2}.rs-k-wa{--c:#0B78BC;--s:#E7F3FB}.rs-k-vi{--c:#0C8263;--s:#E3F6EF}.rs-k-ex{--c:#3A50CC;--s:#ECEFFD}
+.rs-ic{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:var(--c);color:#fff}
+.rs-ic svg{width:21px;height:21px}
+.rs-tx{min-width:0}
+.rs-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.rs-title{font-weight:800;font-size:.9rem;color:#10273A}
+.rs-val{margin:2px 0 4px;font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:#10273A;font-variant-numeric:tabular-nums;line-height:1.2;overflow-wrap:anywhere}
+.rs-val small{font-size:.74rem;font-weight:700;color:#3A5163;letter-spacing:0}
+.rs-tx p{margin:2px 0 0!important;color:#3A5163;font-size:.84rem;line-height:1.45}
+.rs-tx p b{color:#10273A}
+.rs-pill{display:inline-block;padding:3px 9px;border-radius:99px;font-size:.72rem;font-weight:800;white-space:nowrap;line-height:1.3}
+.rs-ok{background:#D8F1E3;color:#0F6B40}.rs-elev{background:#FFEDB8;color:#6E4700}.rs-s1{background:#FFDCC6;color:#8A3400}.rs-s2{background:#FCD6DA;color:#991B2C}.rs-crisis{background:#B3122A;color:#fff}.rs-low{background:#D3E3FF;color:#0B3A86}.rs-ctx{background:#E4ECEE;color:#3A5163}
+.rs-note{margin:12px 0 0!important;font-size:.76rem;color:#5C7180;line-height:1.45}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det{padding:0!important;overflow:hidden}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:12px 16px;cursor:pointer}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det>summary::-webkit-details-marker{display:none}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det>summary h3{margin:0!important;font-size:1rem!important;display:flex;align-items:center;gap:8px}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det>summary::after{content:"";width:10px;height:10px;border-right:2.5px solid var(--sp-muted);border-bottom:2.5px solid var(--sp-muted);transform:rotate(45deg);transition:transform var(--sp-med) var(--sp-ease);margin-top:-4px}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) details.rs-det .tablewrap{padding:0 8px 8px}
+.rs-count{display:inline-grid;place-items:center;min-width:24px;height:22px;padding:0 7px;border-radius:99px;background:var(--sp-line2,#E8EFF0);color:#3A5163;font-size:.74rem;font-weight:800}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table{min-width:0!important;width:100%}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table td,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table th{padding:9px 6px!important;font-size:.82rem!important;white-space:nowrap}
+@media print{
+  #printRecord .rs-card{border:1px solid #c5d4f2;border-radius:10px;padding:8px 10px;break-inside:auto}
+  #printRecord .rs-card h3{font-size:11pt!important;margin:0 0 2px!important}
+  #printRecord .rs-period{font-size:8.5pt;margin:0 0 6px!important}
+  #printRecord .rs-list{grid-template-columns:1fr 1fr;gap:6px}
+  #printRecord .rs-row{grid-template-columns:26px 1fr;gap:8px;padding:7px 8px;border-radius:8px;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #printRecord .rs-ic{width:26px;height:26px;border-radius:8px}#printRecord .rs-ic svg{width:15px;height:15px}
+  #printRecord .rs-title{font-size:8.5pt}#printRecord .rs-val{font-size:11pt}#printRecord .rs-tx p{font-size:7.8pt}
+  #printRecord .rs-pill{font-size:7pt;padding:1px 6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #printRecord .rs-note{font-size:7.5pt}
+}
+
+.rs-tm{display:block;color:#5C7180;font-size:.72rem}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table td.rs-wrap{white-space:normal!important;min-width:80px}
+#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table td,#spApp :is(#inicio,#presion,#mapa-presion,#glucosa,#agua,#graficas,#medicamentos,#consultas,#examenes,#paciente,#avisos,#asistente,#guia,#panel,#reportes,#examrep,#respaldo) .rs-table th{padding:9px 5px!important}
+#spApp #inicio .sp-t .v small{color:rgba(255,255,255,.8)!important}
+#spApp #inicio .sp-t .when{color:rgba(255,255,255,.75)!important}
+#spApp .tabbar .tab{z-index:2}
+#spApp #paciente .patient-summary-table{width:100%!important;max-width:100%!important;table-layout:fixed}
+#spApp #paciente .patient-summary-table td,#spApp #paciente .patient-summary-table th{white-space:normal!important;overflow-wrap:anywhere}
+#spApp #mapa-presion :is(.premium-topline,.map-heart-intro){display:none!important}
+#spApp #mapa-presion .map-patient-summary{background:var(--mod-soft)!important;color:var(--sp-ink)!important;border:0!important;box-shadow:none!important}
+#spApp #mapa-presion .map-patient-summary :is(strong,span,p){color:var(--sp-ink)!important}
+#spApp #mapa-presion .map-patient-summary span{color:var(--sp-ink2)!important}
+#spApp #mapa-presion .map-monitor-shell{background:var(--sp-surface)!important;background-image:none!important}
+
 </style>
 <script id="panel-js">
 /* SaludPlus · traducción completa al inglés (complemento de i18n) */
@@ -6745,6 +7043,7 @@ body dialog.inst-sheet .btn{min-height:46px;border-radius:14px}
     'Respira lento 5 minutos: inhala 4 segundos, exhala 6.': 'Breathe slowly for 5 minutes: in for 4 seconds, out for 6.', 'Consejos que ayudan': 'Tips that help', 'No fumes': 'Don’t smoke', 'Entre fechas': 'Between dates',
     'Secciones': 'Sections', 'Enviar': 'Send', 'Reiniciar reloj': 'Restart timer', 'Buscar examen': 'Search exam', 'Observaciones:': 'Notes:', 'Elevada': 'Elevated', 'Etapa 1': 'Stage 1', 'Etapa 2': 'Stage 2',
     'Instala SaludPlus en tu teléfono': 'Install SaludPlus on your phone', 'Ábrela con un toque desde la pantalla de inicio': 'Open it with one tap from your home screen', 'Instalar': 'Install', 'Ocultar aviso': 'Hide notice',
+    'Cómo medirte bien': 'How to measure correctly', 'Guía de presión': 'BP guide', 'En rango': 'In range', 'Tus controles': 'Your trackers', 'Registro rápido': 'Quick log', 'Abrir guía de presión': 'Open blood pressure guide',
     /* Expediente impreso */
     'EXPEDIENTE MÉDICO Y CONTROL DE SALUD': 'MEDICAL RECORD AND HEALTH TRACKING', 'Historia clínica personal · Seguimiento de presión, glucosa, medicamentos, citas y exámenes': 'Personal medical history · Blood pressure, glucose, medications, appointments and exams',
     'Fecha de emisión': 'Issue date', 'Datos del paciente': 'Patient details', 'Nombre completo': 'Full name', 'Correo': 'Email', 'Alergias:': 'Allergies:',
@@ -7136,6 +7435,303 @@ body dialog.inst-sheet .btn{min-height:46px;border-radius:14px}
     show();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* SaludPlus v70 · Reportes claros: resumen de lo más importante + detalle ordenado */
+(function () {
+  'use strict';
+  if (typeof data === 'undefined') return;
+  var isEN = function () { return typeof currentLang !== 'undefined' && currentLang === 'en'; };
+  var L = function (es, en) { return isEN() ? en : es; };
+  var R = Math.round, n = function (v) { var x = parseFloat(v); return isFinite(x) ? x : null; };
+  var avg = function (a) { a = a.filter(function (v) { return v != null; }); return a.length ? a.reduce(function (s, v) { return s + v; }, 0) / a.length : null; };
+  var WHEN = { 'Ayunas': 'Fasting', 'Antes de comer': 'Before eating', '2 horas después de comer': '2 hours after eating', 'Antes de dormir': 'Before bed', 'Otro': 'Other' };
+  var wtxt = function (w) { return isEN() && WHEN[w] ? WHEN[w] : (w || '—'); };
+  function bpCat(s, d) { if (s >= 180 || d >= 120) return ['crisis', L('Crisis', 'Crisis')]; if (s >= 140 || d >= 90) return ['s2', L('Etapa 2', 'Stage 2')]; if (s >= 130 || d >= 80) return ['s1', L('Etapa 1', 'Stage 1')]; if (s >= 120) return ['elev', L('Elevada', 'Elevated')]; return ['ok', 'Normal']; }
+  function glCat(v, w) { var s = glucoseStatus(v, w); return s.key === 'low' ? ['low', L('Baja', 'Low')] : s.key === 'usual' ? ['ok', L('En rango', 'In range')] : s.key === 'elevated' ? ['elev', L('Elevada', 'Elevated')] : s.key === 'high' ? ['s2', L('Alta', 'High')] : ['ctx', L('Según contexto', 'By context')]; }
+  var pill = function (c) { return '<span class="rs-pill rs-' + c[0] + '">' + esc(c[1]) + '</span>'; };
+  var days = function (a, b) { return Math.round((new Date(b + 'T12:00:00') - new Date(a + 'T12:00:00')) / 864e5) + 1; };
+  var dshort = function (iso) { return fmtDate(iso); };
+  var ICON = {
+    bp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M3 12h4l2-3 3 6 2-3h7"/></svg>',
+    gl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>',
+    me: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-40 12 12)"/><path d="M9 8.5l6 7"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.3H9a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M7 9c2.5 1.2 7.5 1.2 10 0"/></svg>',
+    vi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+    ex: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg>'
+  };
+  function row(k, title, value, status, lines) {
+    return '<div class="rs-row rs-k-' + k + '"><span class="rs-ic" aria-hidden="true">' + ICON[k] + '</span><div class="rs-tx"><div class="rs-top"><span class="rs-title">' + title + '</span>' + (status || '') + '</div><div class="rs-val">' + value + '</div>' + (lines || []).filter(Boolean).map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div></div>';
+  }
+
+  /* Calcula el resumen de un periodo */
+  function summary(r) {
+    var td = today(), end = r.end > td ? td : r.end, nd = Math.max(1, days(r.start, end));
+    var inR = function (x) { return x.date >= r.start && x.date <= r.end; };
+    // Presión
+    var bps = data.bp.filter(function (x) { return inR(x) && validBP(x); }).map(function (x) { var p = preferredArmReading(x); return p ? { date: x.date, time: x.time || '', sys: p.sys, dia: p.dia, pulse: n(p.pulse) } : null; }).filter(Boolean);
+    var out = [];
+    if (bps.length) {
+      var s = avg(bps.map(function (x) { return x.sys; })), d = avg(bps.map(function (x) { return x.dia; })), c = bpCat(s, d);
+      var hi = bps.filter(function (x) { return x.sys >= 130 || x.dia >= 80; }).length, top = bps.slice().sort(function (a, b) { return (b.sys + b.dia) - (a.sys + a.dia); })[0];
+      var pu = avg(bps.map(function (x) { return x.pulse; }));
+      out.push(row('bp', L('Presión arterial', 'Blood pressure'), R(s) + '/' + R(d) + ' <small>mmHg ' + L('promedio', 'average') + '</small>', pill(c), [
+        L(hi + ' de ' + bps.length + ' lecturas estuvieron en 130/80 o más.', hi + ' of ' + bps.length + ' readings were 130/80 or higher.'),
+        L('La más alta: <b>' + top.sys + '/' + top.dia + '</b> el ' + dshort(top.date) + (top.time ? ' a las ' + esc(top.time) : '') + '.', 'Highest: <b>' + top.sys + '/' + top.dia + '</b> on ' + dshort(top.date) + (top.time ? ' at ' + esc(top.time) : '') + '.'),
+        pu ? L('Pulso promedio: ' + R(pu) + ' lpm.', 'Average pulse: ' + R(pu) + ' bpm.') : ''
+      ]));
+    } else out.push(row('bp', L('Presión arterial', 'Blood pressure'), '—', '', [L('No hay mediciones en este periodo.', 'No readings in this period.')]));
+    // Glucosa
+    var gls = data.glucose.filter(function (x) { return inR(x) && n(x.value) > 0; });
+    if (gls.length) {
+      var fa = gls.filter(function (x) { return x.when === 'Ayunas'; }).map(function (x) { return n(x.value); }), po = gls.filter(function (x) { return x.when === '2 horas después de comer'; }).map(function (x) { return n(x.value); });
+      var all = gls.map(function (x) { return n(x.value); }), main = fa.length ? avg(fa) : avg(all), gc = fa.length ? glCat(main, 'Ayunas') : ['ctx', L('Según contexto', 'By context')];
+      var out2 = gls.filter(function (x) { var k = glCat(n(x.value), x.when)[0]; return k === 'elev' || k === 's2' || k === 'low'; }).length;
+      out.push(row('gl', L('Glucosa', 'Glucose'), R(main) + ' <small>mg/dL ' + (fa.length ? L('en ayunas', 'fasting') : L('promedio', 'average')) + '</small>', pill(gc), [
+        po.length ? L('Después de comer (2 h): <b>' + R(avg(po)) + ' mg/dL</b> en promedio (' + po.length + ').', 'After eating (2 h): <b>' + R(avg(po)) + ' mg/dL</b> on average (' + po.length + ').') : '',
+        L(gls.length + ' mediciones; mínima ' + Math.min.apply(0, all) + ' y máxima ' + Math.max.apply(0, all) + ' mg/dL.', gls.length + ' readings; lowest ' + Math.min.apply(0, all) + ' and highest ' + Math.max.apply(0, all) + ' mg/dL.'),
+        out2 ? L(out2 + ' fuera del rango de referencia.', out2 + ' outside the reference range.') : L('Todas dentro del rango de referencia o sin rango estándar.', 'All within the reference range or without a standard range.')
+      ]));
+    } else out.push(row('gl', L('Glucosa', 'Glucose'), '—', '', [L('No hay mediciones en este periodo.', 'No readings in this period.')]));
+    // Medicinas
+    var meds = (data.meds || []).filter(function (m) { return m.time && (!m.start || m.start <= end) && (!m.end || m.end >= r.start); });
+    if (meds.length) {
+      var exp = 0, got = 0, per = meds.map(function (m) {
+        var a = m.start && m.start > r.start ? m.start : r.start, b = m.end && m.end < end ? m.end : end, e = a <= b ? days(a, b) : 0;
+        var t = (m.taken || []).filter(function (k) { return k.date >= a && k.date <= b; }).length; exp += e; got += Math.min(t, e);
+        return esc(m.name) + ' ' + Math.min(t, e) + '/' + e;
+      });
+      var pct = exp ? R(got / exp * 100) : 0;
+      out.push(row('me', L('Medicinas', 'Medications'), got + ' <small>' + L('de', 'of') + ' ' + exp + ' ' + L('tomas registradas', 'doses logged') + '</small>', pill([pct >= 90 ? 'ok' : pct >= 60 ? 'elev' : 's2', pct + '%']), [
+        L('Por medicina: ', 'By medication: ') + per.join(' · '),
+        pct < 90 ? L('Si tomaste dosis sin marcarlas, anótalas para que el registro sea exacto.', 'If you took doses without marking them, log them so the record is accurate.') : ''
+      ]));
+    } else out.push(row('me', L('Medicinas', 'Medications'), '—', '', [L('No hay medicinas activas en este periodo.', 'No active medications in this period.')]));
+    // Agua
+    var w = data.water || { goal: 2000, logs: [] }, goal = n(w.goal) || 2000, by = {};
+    (w.logs || []).filter(inR).forEach(function (x) { by[x.date] = (by[x.date] || 0) + (n(x.ml) || 0); });
+    var tot = Object.keys(by).reduce(function (s, k) { return s + by[k]; }, 0), met = Object.keys(by).filter(function (k) { return by[k] >= goal; }).length, dav = tot / nd;
+    out.push(row('wa', L('Agua', 'Water'), (tot ? R(dav) : 0) + ' <small>ml ' + L('por día', 'per day') + '</small>', pill([dav >= goal ? 'ok' : dav >= goal * .6 ? 'elev' : 'ctx', R(dav / goal * 100) + '% ' + L('de la meta', 'of goal')]), [
+      L('Cumpliste la meta de ' + goal + ' ml ' + met + ' de ' + nd + ' días.', 'You reached the ' + goal + ' ml goal on ' + met + ' of ' + nd + ' days.')
+    ]));
+    // Próxima cita
+    var nx = (data.visits || []).filter(function (v) { return v.nextDate && v.nextDate >= td; }).sort(function (a, b) { return a.nextDate.localeCompare(b.nextDate); })[0];
+    var lastV = (data.visits || []).filter(function (v) { return v.date && v.date <= td; }).sort(function (a, b) { return b.date.localeCompare(a.date); })[0];
+    out.push(row('vi', L('Consultas', 'Appointments'), nx ? dshort(nx.nextDate) + (nx.nextTime ? ' <small>' + esc(nx.nextTime) + '</small>' : '') : '—', nx ? pill(['ctx', L('En ' + (days(td, nx.nextDate) - 1) + ' días', 'In ' + (days(td, nx.nextDate) - 1) + ' days')]) : '', [
+      nx ? L('Próxima cita con <b>' + esc(nx.doctor || 'tu médico') + '</b>' + (nx.specialty ? ' (' + esc(nx.specialty) + ')' : '') + '.', 'Next appointment with <b>' + esc(nx.doctor || 'your doctor') + '</b>' + (nx.specialty ? ' (' + esc(nx.specialty) + ')' : '') + '.') : L('No tienes citas próximas registradas.', 'No upcoming appointments saved.'),
+      lastV ? L('Última consulta: ' + dshort(lastV.date) + (lastV.notes ? ' · ' + esc(lastV.notes) : ''), 'Last visit: ' + dshort(lastV.date) + (lastV.notes ? ' · ' + esc(lastV.notes) : '')) : ''
+    ]));
+    // Exámenes
+    var res = (data.examResults || []).slice().sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); }), last = res[0];
+    var plans = (data.examPlans || []).filter(function (p) { return p.nextDate && p.nextDate < td; });
+    if (last || plans.length) {
+      var alt = last ? (last.entries || []).filter(function (e) { return e.status === 'altered' || e.status === 'alterado' || e.status === 'bad'; }) : [];
+      out.push(row('ex', L('Exámenes', 'Exams'), last ? esc(last.name) + ' <small>' + dshort(last.date) + '</small>' : '—', last ? pill(alt.length ? ['s2', alt.length + ' ' + L('alterado' + (alt.length > 1 ? 's' : ''), 'abnormal')] : ['ok', 'Normal']) : '', [
+        alt.length ? L('Valores fuera de rango: ', 'Out-of-range values: ') + alt.map(function (e) { return '<b>' + esc(e.name) + ' ' + esc(e.value) + (e.unit ? ' ' + esc(e.unit) : '') + '</b>'; }).join(', ') + '.' : '',
+        last && last.summary ? L('Indicación: ', 'Instruction: ') + esc(last.summary) : '',
+        plans.length ? L('Controles vencidos: ', 'Overdue check-ups: ') + plans.map(function (p) { return esc(p.name); }).join(', ') + '.' : ''
+      ]));
+    }
+    return { html: out.join(''), bps: bps, gls: gls };
+  }
+  function summaryCard(r, label) {
+    var s = summary(r);
+    return '<div class="card report-block rs-card"><h3>' + L('Resumen de lo más importante', 'Key summary') + '</h3><p class="rs-period">' + esc(label) + ' · ' + dshort(r.start) + ' ' + L('al', 'to') + ' ' + dshort(r.end) + '</p><div class="rs-list">' + s.html + '</div><p class="rs-note">' + L('Clasificación orientativa para adultos (AHA para presión; referencias de laboratorio para glucosa). No es un diagnóstico: revísalo con tu médico.', 'Guidance categories for adults (AHA for blood pressure; laboratory references for glucose). Not a diagnosis: review it with your doctor.') + '</p></div>';
+  }
+
+  /* Reporte por periodo (reemplaza al anterior) */
+  window.calculateHealthReport = function (startDate, endDate, label) {
+    if (!startDate || !endDate) { toast(t('Selecciona una fecha inicial y una fecha final.')); return false; }
+    if (startDate > endDate) { toast(t('La fecha inicial no puede ser posterior a la fecha final.')); return false; }
+    var r = { start: startDate, end: endDate }, lab = t(label);
+    var raw = data.bp.filter(function (x) { return x.date >= r.start && x.date <= r.end && validBP(x); }).sort(byDateAsc);
+    var gls = data.glucose.filter(function (x) { return x.date >= r.start && x.date <= r.end && n(x.value) > 0; }).sort(byDateAsc);
+    var html = summaryCard(r, lab);
+    html += '<details class="card report-block rs-det" open><summary><h3>' + L('Mediciones de presión', 'Blood pressure readings') + ' <span class="rs-count">' + raw.length + '</span></h3></summary>' + (raw.length ?
+      '<div class="tablewrap"><table class="report-table rs-table"><thead><tr><th>' + L('Fecha', 'Date') + '</th><th>' + L('Hora', 'Time') + '</th><th>' + L('Izq.', 'Left') + '</th><th>' + L('Der.', 'Right') + '</th><th>' + L('Pulso', 'Pulse') + '</th><th>' + L('Estado', 'Status') + '</th></tr></thead><tbody>' +
+      raw.map(function (x) { var p = preferredArmReading(x), c = p ? bpCat(p.sys, p.dia) : ['ctx', '—'], lft = n(x.ls) ? n(x.ls) + '/' + n(x.ld) : '—', rgt = n(x.rs) ? n(x.rs) + '/' + n(x.rd) : '—'; return '<tr><td>' + dshort(x.date) + '<small class="rs-tm">' + esc(x.time || '') + '</small></td><td>' + lft + '</td><td>' + rgt + '</td><td>' + (n(x.lp) || n(x.rp) || '—') + '</td><td>' + pill(c) + '</td></tr>'; }).join('') +
+      '</tbody></table></div>' : '<p class="muted">' + L('Sin mediciones en este periodo.', 'No readings in this period.') + '</p>') + '</details>';
+    html += '<details class="card report-block rs-det" open><summary><h3>' + L('Mediciones de glucosa', 'Glucose readings') + ' <span class="rs-count">' + gls.length + '</span></h3></summary>' + (gls.length ?
+      '<div class="tablewrap"><table class="report-table rs-table"><thead><tr><th>' + L('Fecha', 'Date') + '</th><th>' + L('Hora', 'Time') + '</th><th>mg/dL</th><th>' + L('Momento', 'Timing') + '</th><th>' + L('Estado', 'Status') + '</th></tr></thead><tbody>' +
+      gls.map(function (x) { return '<tr><td>' + dshort(x.date) + '<small class="rs-tm">' + esc(x.time || '') + '</small></td><td><b>' + n(x.value) + '</b></td><td>' + esc(wtxt(x.when)) + '</td><td>' + pill(glCat(n(x.value), x.when)) + '</td></tr>'; }).join('') +
+      '</tbody></table></div>' : '<p class="muted">' + L('Sin mediciones en este periodo.', 'No readings in this period.') + '</p>') + '</details>';
+    document.getElementById('reportOutput').innerHTML = html;
+    var vb = raw, avgSys = avg(vb.map(function (x) { return avg([n(x.ls), n(x.rs)]); })), avgDia = avg(vb.map(function (x) { return avg([n(x.ld), n(x.rd)]); }));
+    window.currentHealthReport = { period: 'custom', label: label, range: r, bps: vb, gls: gls, avgSys: avgSys, avgDia: avgDia, avgPam: null, avgG: avg(gls.map(function (x) { return n(x.value); })) };
+    window.regenReport = function () { return window.calculateHealthReport(startDate, endDate, label); };
+    return true;
+  };
+  /* Reporte clínico completo: el resumen va primero */
+  var _clin = window.clinicalReportHtml;
+  if (typeof _clin === 'function') window.clinicalReportHtml = function () {
+    var r0 = _clin.apply(this, arguments), out = document.getElementById('reportOutput'); if (!out) return r0;
+    var ds = data.bp.concat(data.glucose).map(function (x) { return x.date; }).filter(Boolean).sort();
+    var r = { start: ds[0] || today(), end: today() }, wrap = document.createElement('div'); wrap.innerHTML = summaryCard(r, L('Todo tu historial', 'Your full history'));
+    var first = out.firstElementChild; out.insertBefore(wrap.firstElementChild, first ? first.nextSibling : null);
+    window.regenReport = window.clinicalReportHtml;
+    return r0;
+  };
+})();
+
+/* SaludPlus v70 · movimiento, Hoy en Inicio, barra inferior con indicador y registro rápido */
+(function () {
+  'use strict';
+  var app = document.getElementById('spApp'); if (!app) return;
+  var isEN = function () { return typeof currentLang !== 'undefined' && currentLang === 'en'; };
+  var L = function (es, en) { return isEN() ? en : es; };
+  var reduce = function () { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+  var SVG = {
+    heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M3 12h4l2-3 3 6 2-3h7"/></svg>',
+    drop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>',
+    glass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1.5 17a1.5 1.5 0 0 1-1.5 1.3H9a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M7 9c2.5 1.2 7.5 1.2 10 0"/></svg>',
+    cal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+    plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>'
+  };
+
+  /* ---- utilidades de datos ---- */
+  var lastBy = function (arr) { return (arr || []).slice().sort(function (a, b) { return ((b.date || '') + (b.time || '')).localeCompare((a.date || '') + (a.time || '')); })[0]; };
+  function bpCat(s, d) { if (s >= 180 || d >= 120) return ['crisis', L('Crisis', 'Crisis')]; if (s >= 140 || d >= 90) return ['s2', L('Etapa 2', 'Stage 2')]; if (s >= 130 || d >= 80) return ['s1', L('Etapa 1', 'Stage 1')]; if (s >= 120) return ['elev', L('Elevada', 'Elevated')]; return ['ok', 'Normal']; }
+  function glCat(v, w) { var s = typeof glucoseStatus === 'function' ? glucoseStatus(v, w) : { key: '' }; return s.key === 'low' ? ['low', L('Baja', 'Low')] : s.key === 'usual' ? ['ok', L('En rango', 'In range')] : s.key === 'elevated' ? ['elev', L('Elevada', 'Elevated')] : s.key === 'high' ? ['s2', L('Alta', 'High')] : ['', w ? (isEN() ? ({ 'Ayunas': 'Fasting', '2 horas después de comer': '2 h after eating', 'Antes de comer': 'Before eating', 'Antes de dormir': 'Before bed' }[w] || w) : w) : L('Según contexto', 'By context')]; }
+  function when(x) {
+    if (!x || !x.date) return '';
+    var td = today(), y = new Date(td + 'T12:00:00'); y.setDate(y.getDate() - 1); var yd = isoDateLocal(y);
+    var day = x.date === td ? L('Hoy', 'Today') : x.date === yd ? L('Ayer', 'Yesterday') : fmtDate(x.date);
+    return day + (x.time ? ' · ' + x.time : '');
+  }
+  function countUp(el, to, dec) {
+    if (!el) return; to = +to; if (!isFinite(to)) return;
+    if (reduce()) { el.textContent = to.toFixed(dec || 0); return; }
+    var t0 = performance.now(), d = 700;
+    (function step(t) { var p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); el.textContent = (to * e).toFixed(dec || 0); if (p < 1) requestAnimationFrame(step); })(t0);
+  }
+
+  /* ---- Hoy (Inicio) ---- */
+  function renderToday(animate) {
+    var hello = document.querySelector('#inicio .hello'); if (!hello || typeof data === 'undefined') return;
+    var box = document.getElementById('spToday');
+    if (!box) { box = document.createElement('div'); box.id = 'spToday'; box.className = 'sp-today'; box.setAttribute('data-no-i18n', ''); hello.appendChild(box); }
+    var b = lastBy((data.bp || []).filter(function (x) { return typeof validBP !== 'function' || validBP(x); })), p = b && typeof preferredArmReading === 'function' ? preferredArmReading(b) : null;
+    var g = lastBy((data.glucose || []).filter(function (x) { return +x.value > 0; }));
+    var w = data.water || { goal: 2000, logs: [] }, td = today(), ml = (w.logs || []).filter(function (x) { return x.date === td; }).reduce(function (s, x) { return s + (+x.ml || 0); }, 0), goal = +w.goal || 2000;
+    var am = typeof activeMeds === 'function' ? activeMeds() : [], tk = am.filter(function (m) { return (m.taken || []).some(function (k) { return k.date === td; }); }).length;
+    var bc = p ? bpCat(p.sys, p.dia) : null, gc = g ? glCat(+g.value, g.when) : null;
+    box.innerHTML =
+      '<button type="button" class="sp-t bp" data-go="presion"><span class="lb"><i></i>' + L('Presión', 'Blood pressure') + '</span>' + (p ? '<span class="v"><span data-cu="' + p.sys + '">' + p.sys + '</span>/<span data-cu="' + p.dia + '">' + p.dia + '</span><small>mmHg</small></span><span class="st ' + bc[0] + '">' + bc[1] + '</span><span class="when">' + esc(when(b)) + '</span>' : '<span class="v">—</span><span class="when">' + L('Toca para registrar', 'Tap to log') + '</span>') + '</button>' +
+      '<button type="button" class="sp-t gl" data-go="glucosa"><span class="lb"><i></i>' + L('Glucosa', 'Glucose') + '</span>' + (g ? '<span class="v"><span data-cu="' + (+g.value) + '">' + (+g.value) + '</span><small>mg/dL</small></span><span class="st ' + gc[0] + '">' + esc(gc[1]) + '</span><span class="when">' + esc(when(g)) + '</span>' : '<span class="v">—</span><span class="when">' + L('Toca para registrar', 'Tap to log') + '</span>') + '</button>' +
+      '<button type="button" class="sp-t wa" data-go="agua"><span class="lb"><i></i>' + L('Agua hoy', 'Water today') + '</span><span class="v"><span data-cu="' + ml + '">' + ml + '</span><small>/ ' + goal + ' ml</small></span><span class="bar"><b data-w="' + Math.min(100, Math.round(ml / goal * 100)) + '"></b></span><span class="when">' + Math.round(ml / goal * 100) + '% ' + L('de tu meta', 'of your goal') + '</span></button>' +
+      '<button type="button" class="sp-t me" data-go="medicamentos"><span class="lb"><i></i>' + L('Medicinas hoy', 'Medications today') + '</span>' + (am.length ? '<span class="v"><span data-cu="' + tk + '">' + tk + '</span><small>' + L('de', 'of') + ' ' + am.length + '</small></span><span class="st ' + (tk === am.length ? 'ok' : 'elev') + '">' + (tk === am.length ? L('Completo', 'Done') : L((am.length - tk) + ' pendiente' + (am.length - tk > 1 ? 's' : ''), (am.length - tk) + ' pending')) + '</span>' : '<span class="v">—</span><span class="when">' + L('Sin medicinas activas', 'No active medications') + '</span>') + '</button>';
+    box.querySelectorAll('[data-go]').forEach(function (el) { el.addEventListener('click', function () { showView(el.dataset.go); }); });
+    var bar = box.querySelector('.bar b');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { if (bar) bar.style.width = bar.dataset.w + '%'; }); });
+    if (animate) box.querySelectorAll('[data-cu]').forEach(function (el) { countUp(el, el.dataset.cu); });
+  }
+  function homeExtras() {
+    var grid = document.querySelector('#inicio .shortcut-grid'); if (!grid) return;
+    if (!document.getElementById('spGuideTile')) {
+      var prof = grid.querySelector('.shortcut-profile');
+      var t = document.createElement('button'); t.type = 'button'; t.id = 'spGuideTile'; t.className = 'shortcut-card shortcut-guide';
+      t.setAttribute('aria-label', 'Abrir guía de presión'); t.onclick = function () { showView('guia'); };
+      t.innerHTML = '<span class="shortcut-icon" aria-hidden="true"><svg class="art" viewBox="0 0 64 64"><path d="M10 12c7-3 15-3 22 2v40c-7-5-15-5-22-2z" fill="#fff"/><path d="M54 12c-7-3-15-3-22 2v40c7-5 15-5 22-2z" fill="#fff" fill-opacity=".85"/><path d="M15 24h11M15 31h11M15 38h8" stroke="#0B7A75" stroke-width="3" stroke-linecap="round"/><path d="M38 30l4 4 7-8" stroke="#0B7A75" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="shortcut-copy"><strong data-i18n>Guía de presión</strong><small data-i18n>Cómo medirte bien</small></span>';
+      grid.insertBefore(t, prof);
+    }
+    var sc = document.querySelector('#inicio .home-shortcuts');
+    if (sc && !document.getElementById('spSecMods')) { var h = document.createElement('div'); h.id = 'spSecMods'; h.className = 'sp-sec'; h.innerHTML = '<h2 data-i18n>Tus controles</h2>'; sc.parentNode.insertBefore(h, sc); }
+  }
+
+  /* ---- Entrada de vistas ---- */
+  function enter(id) {
+    var v = document.getElementById(id); if (!v || reduce()) return;
+    document.querySelectorAll('.view.sp-enter').forEach(function (o) { if (o !== v) o.classList.remove('sp-enter'); });
+    var kids = Array.prototype.filter.call(v.children, function (c) { return !c.hidden; });
+    kids.forEach(function (c, i) { c.style.setProperty('--i', Math.min(i, 8)); });
+    v.classList.remove('sp-enter'); void v.offsetWidth; v.classList.add('sp-enter');
+  }
+
+  /* ---- Barra inferior: indicador y botón + ---- */
+  var ind, fab;
+  function placeInd() {
+    var bar = document.querySelector('.tabbar'), a = bar && bar.querySelector('.tab.active .ico'); if (!bar || !ind) return;
+    if (!a) { ind.style.opacity = '0'; return; }
+    var br = bar.getBoundingClientRect(), r = a.getBoundingClientRect();
+    ind.style.opacity = '1'; ind.style.transform = 'translate(' + (r.left - br.left) + 'px,' + (r.top - br.top - 8) + 'px)';
+  }
+  function setupBar() {
+    var bar = document.querySelector('.tabbar'); if (!bar || bar.dataset.sp) return; bar.dataset.sp = '1';
+    var tabs = bar.querySelectorAll('.tab');
+    var gap = document.createElement('span'); gap.className = 'sp-gap'; gap.setAttribute('aria-hidden', 'true');
+    if (tabs[2]) bar.insertBefore(gap, tabs[2]); else bar.appendChild(gap);
+    ind = document.createElement('span'); ind.className = 'sp-ind'; ind.setAttribute('aria-hidden', 'true'); bar.insertBefore(ind, bar.firstChild);
+    fab = document.createElement('button'); fab.type = 'button'; fab.className = 'sp-fab'; fab.setAttribute('aria-label', 'Registro rápido'); fab.setAttribute('aria-expanded', 'false'); fab.innerHTML = SVG.plus;
+    fab.addEventListener('click', function () { sheetOpen ? closeSheet() : openSheet(); });
+    app.appendChild(fab);
+    window.addEventListener('resize', placeInd);
+    setTimeout(placeInd, 50);
+  }
+
+  /* ---- Hoja de registro rápido ---- */
+  var sheetOpen = false, back, sheet, lastFocus;
+  function medRows() {
+    var am = typeof activeMeds === 'function' ? activeMeds().slice().sort(function (a, b) { return (a.time || '').localeCompare(b.time || ''); }) : [], td = today();
+    if (!am.length) return '<p class="sp-empty-m">' + L('No tienes medicinas activas. Agrégalas en Medicinas.', 'You have no active medications. Add them in Medications.') + '</p>';
+    return am.map(function (m) {
+      var done = (m.taken || []).some(function (k) { return k.date === td; });
+      return '<div class="sp-mrow' + (done ? ' done' : '') + '"><div class="t"><b>' + esc(m.name) + '</b><small>' + esc([m.dose, m.time].filter(Boolean).join(' · ')) + (done ? ' · ' + L('Tomada', 'Taken') : '') + '</small></div><button type="button" data-med="' + esc(m.id) + '"' + (done ? ' disabled' : '') + '>' + (done ? '✓' : L('Tomar', 'Take')) + '</button></div>';
+    }).join('');
+  }
+  function openSheet() {
+    if (sheetOpen) return; sheetOpen = true; lastFocus = document.activeElement;
+    back = document.createElement('div'); back.className = 'sp-sheet-back';
+    sheet = document.createElement('div'); sheet.className = 'sp-sheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); sheet.setAttribute('aria-labelledby', 'spSheetT'); sheet.setAttribute('data-no-i18n', '');
+    sheet.innerHTML = '<div class="grab" aria-hidden="true"></div><h2 id="spSheetT">' + L('Registro rápido', 'Quick log') + '</h2><p class="sub">' + L('Elige qué quieres anotar ahora.', 'Choose what you want to log now.') + '</p>' +
+      '<div class="sp-qgrid">' +
+      '<button type="button" class="sp-q bp" data-q="presion"><i>' + SVG.heart + '</i><span><b>' + L('Presión', 'Blood pressure') + '</b><small>' + L('Nueva medición', 'New reading') + '</small></span></button>' +
+      '<button type="button" class="sp-q gl" data-q="glucosa"><i>' + SVG.drop + '</i><span><b>' + L('Glucosa', 'Glucose') + '</b><small>' + L('Nueva medición', 'New reading') + '</small></span></button>' +
+      '<button type="button" class="sp-q wa" data-q="agua250"><i>' + SVG.glass + '</i><span><b>+250 ml</b><small>' + L('Un vaso de agua', 'One glass of water') + '</small></span></button>' +
+      '<button type="button" class="sp-q vi" data-q="consultas"><i>' + SVG.cal + '</i><span><b>' + L('Cita', 'Appointment') + '</b><small>' + L('Nueva consulta', 'New visit') + '</small></span></button>' +
+      '</div><div class="sp-meds"><h3>' + L('Medicinas de hoy', 'Today’s medications') + '</h3><div id="spMedRows">' + medRows() + '</div></div>' +
+      '<button type="button" class="sp-close">' + L('Cerrar', 'Close') + '</button>';
+    document.body.appendChild(back); document.body.appendChild(sheet);
+    requestAnimationFrame(function () { back.classList.add('open'); sheet.classList.add('open'); });
+    fab && fab.setAttribute('aria-expanded', 'true');
+    back.addEventListener('click', closeSheet);
+    sheet.querySelector('.sp-close').addEventListener('click', closeSheet);
+    sheet.addEventListener('click', function (e) {
+      var q = e.target.closest('[data-q]'), m = e.target.closest('[data-med]');
+      if (q) {
+        var k = q.dataset.q;
+        if (k === 'agua250') { if (typeof addWater === 'function') { addWater(250); if (typeof render === 'function') render(); } q.querySelector('small').textContent = L('¡Anotado! Toca para otro vaso', 'Logged! Tap for another glass'); return; }
+        closeSheet(); showView(k);
+        setTimeout(function () { var f = document.querySelector('#' + k + ' form input:not([type=hidden]):not([type=date]):not([type=time]), #' + k + ' form select'); if (k !== 'consultas' && f) { f.scrollIntoView({ block: 'center', behavior: reduce() ? 'auto' : 'smooth' }); try { f.focus({ preventScroll: true }); } catch (x) { } } }, 260);
+      } else if (m && typeof medTaken === 'function') { medTaken(m.dataset.med); if (typeof render === 'function') render(); document.getElementById('spMedRows').innerHTML = medRows(); }
+    });
+    document.addEventListener('keydown', escClose);
+    setTimeout(function () { var f = sheet.querySelector('.sp-q'); f && f.focus(); }, 60);
+  }
+  function escClose(e) { if (e.key === 'Escape') closeSheet(); }
+  function closeSheet() {
+    if (!sheetOpen) return; sheetOpen = false; document.removeEventListener('keydown', escClose);
+    fab && fab.setAttribute('aria-expanded', 'false');
+    var s = sheet, bk = back; s.classList.remove('open'); bk.classList.remove('open');
+    setTimeout(function () { s.remove(); bk.remove(); }, reduce() ? 0 : 420);
+    if (lastFocus && lastFocus.focus) try { lastFocus.focus(); } catch (x) { }
+  }
+
+  /* ---- enganches ---- */
+  var _show = window.showView;
+  window.showView = function (id) {
+    if (sheetOpen) closeSheet();
+    var r = _show.apply(this, arguments);
+    var cur = typeof currentView !== 'undefined' ? currentView : id;
+    if (cur === 'inicio') renderToday(true);
+    enter(cur); placeInd();
+    return r;
+  };
+  var _render = window.render;
+  if (typeof _render === 'function') window.render = function () { var r = _render.apply(this, arguments); try { renderToday(false); } catch (e) { } return r; };
+  window.addEventListener('scroll', function () { app.classList.toggle('scrolled', scrollY > 6); }, { passive: true });
+  function init() { setupBar(); homeExtras(); renderToday(true); if (typeof applyLanguage === 'function') applyLanguage(currentLang); placeInd(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  window.addEventListener('load', placeInd);
 })();
 
 (function(){var _r=window.render;if(typeof _r==='function'){window.render=function(){var o=_r.apply(this,arguments);try{if(typeof currentView!=='undefined'&&currentView==='panel')renderPanel();}catch(e){}return o;};}})();
